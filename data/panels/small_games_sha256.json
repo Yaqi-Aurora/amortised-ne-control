@@ -1,0 +1,38 @@
+{
+ "train_n3": {
+  "games": 4096,
+  "payoff_sha256": "1e933a8083ca871053364853a3d9f72a4b913cd862a3ea91136470149035100f"
+ },
+ "train_n4": {
+  "games": 4096,
+  "payoff_sha256": "4f118409f120b2de8a42ff29b48b51a27cf31b37c6f2b5843ae6f65686be64dd"
+ },
+ "train_n5": {
+  "games": 4096,
+  "payoff_sha256": "910574a46fcdb59b745f69716659fe7e65cf697ed1280a7beefee0b432eb2a45"
+ },
+ "dev_n3": {
+  "games": 512,
+  "payoff_sha256": "75743de94ed0a2cddafd52a0cedf1cd846c5c2d08f2d9ac6369c8d45388c4d0d"
+ },
+ "dev_n4": {
+  "games": 512,
+  "payoff_sha256": "70555313e70469def5fe1a111bdefeee95c201bcdd8240e6bc0af3cfbb51e19d"
+ },
+ "dev_n5": {
+  "games": 512,
+  "payoff_sha256": "1fcdbbf3c8832ed5b5344313f21634dc738f9574b1c1305e71f0dd523a202db3"
+ },
+ "evaluation_n3": {
+  "games": 1024,
+  "payoff_sha256": "563d15541bbffe913b12b66633681074d445ed189173262051cfe75f0c193615"
+ },
+ "evaluation_n4": {
+  "games": 1024,
+  "payoff_sha256": "1dd82a5fca8f62c5eb04a874fe658b27b4a9176452c78f4e89604a7910255447"
+ },
+ "evaluation_n5": {
+  "games": 1024,
+  "payoff_sha256": "639a503e9e6316c498bd5b838155a5d1c22943203957c40dd0cdb07d0c7546b5"
+ }
+}

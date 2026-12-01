@@ -1,0 +1,112 @@
+{
+ "pools": {
+  "train_n3": {
+   "games": 5466,
+   "payoff_sha256": "62bc4cb70577f4a32a87afc9bd7976cb4331ccef2529a845101fb0e6de80791f"
+  },
+  "dev_n3": {
+   "games": 692,
+   "payoff_sha256": "ad91c2c37a66f25e9b3b1cc4ba8eef18982e806be17b9a144a2ffa7facd50028"
+  },
+  "train_n4": {
+   "games": 5466,
+   "payoff_sha256": "207eb01ccbb1e136a2cf9d09ef202424ced31a13476feb53513ab76af1698cb7"
+  },
+  "dev_n4": {
+   "games": 692,
+   "payoff_sha256": "d5abcfc277969b196e11fad6651d920774739576d03238763578f3623b7f5974"
+  },
+  "train_n5": {
+   "games": 5466,
+   "payoff_sha256": "f9d0c85ad4e2ccda07757618a37863cc6f76e431c4ee6ea5332b26cdd7da1676"
+  },
+  "dev_n5": {
+   "games": 692,
+   "payoff_sha256": "5bfd6708ac1adc05265885ac0b728c3b8a5cdc88a479576435381bcf4b4c69c3"
+  },
+  "train_n10": {
+   "games": 2738,
+   "payoff_sha256": "c0be7be1549d3c6e9fa77b3aa3a21da6b0055b55e2aa2d62a2c417928d76478e"
+  },
+  "dev_n10": {
+   "games": 692,
+   "payoff_sha256": "4ee03a626653e8e20543c4f118bc3e181b8c4cdc68538257bbb89189554044f8"
+  },
+  "train_n20": {
+   "games": 2738,
+   "payoff_sha256": "558e6c44f97eeedde20d19320634d0fd53021ab12f10697f1f3da4afd91f8357"
+  },
+  "dev_n20": {
+   "games": 692,
+   "payoff_sha256": "ba717f5dd281748d3df0466a56990124c1398d270f4de66d185d5b0b24504e4d"
+  },
+  "train_n50": {
+   "games": 2738,
+   "payoff_sha256": "26dcb13885ed8851668590dbcd02cbf5b5c4d0136e2a8705fe9e9ec4a295ab76"
+  },
+  "dev_n50": {
+   "games": 692,
+   "payoff_sha256": "9c22deb79f82e21a96b1976fcdc588c32af990ca7a1be031bf04b6a3ec11835c"
+  },
+  "train_n100": {
+   "games": 2738,
+   "payoff_sha256": "6adfe80db483c4a503c8175c64cc1fcdbe7cbc6166050541d34e65bc4c49d439"
+  },
+  "dev_n100": {
+   "games": 692,
+   "payoff_sha256": "5c20a0091f3f1aa6962386321f9e850de392510860f06d42b3000bed0af63fd2"
+  }
+ },
+ "evaluation": {
+  "n3": {
+   "games": 512,
+   "held_out": false,
+   "payoff_sha256": "86a7b3dcc5681a1f62581ae6d7c40b7ab3f5ce9f50f5d663cee0d5e01efe4f65"
+  },
+  "n4": {
+   "games": 512,
+   "held_out": false,
+   "payoff_sha256": "6f333716f2646db83373af30003cc00b96f6ebc858bc1fcd6d2408fcce8d717a"
+  },
+  "n5": {
+   "games": 512,
+   "held_out": false,
+   "payoff_sha256": "7fd27981760e6bdf84f07abd9fe129097bae76aaf805d137b477f2ad0bef1aa2"
+  },
+  "n10": {
+   "games": 512,
+   "held_out": false,
+   "payoff_sha256": "9b8a6a5143c83522d14ecfa85e7aa48b9d1e53aa93e6d44c060d5e07cc2591b4"
+  },
+  "n20": {
+   "games": 512,
+   "held_out": false,
+   "payoff_sha256": "57da2d63d83dce38bd50081b3268b3fb2d82cd2c95e5c23d05bf4e386824cb9e"
+  },
+  "n50": {
+   "games": 1024,
+   "held_out": false,
+   "payoff_sha256": "ad4dea655a8bcfa3765665dfd915edd3c54c5c1b741cd3e62d5a204175ee5a94"
+  },
+  "n100": {
+   "games": 1024,
+   "held_out": false,
+   "payoff_sha256": "523af522c7db38af4a933b969696733019f8f6f8ee5e4b2a20eae6557edc866f"
+  },
+  "n15": {
+   "games": 512,
+   "held_out": true,
+   "payoff_sha256": "962d233de559e6feb1ec06d65bd0ad91820eb30c4554a47ae026a10cb6d70440"
+  },
+  "n30": {
+   "games": 512,
+   "held_out": true,
+   "payoff_sha256": "1b53fc7f6ab63232b71f1e85f457df25e3e2f06b30286fc128f6e11695e5cb37"
+  },
+  "n75": {
+   "games": 512,
+   "held_out": true,
+   "payoff_sha256": "3893eb448ed13aface48c3061d0aabf49641052eaacb7bf0aeaefe27fbe2e374"
+  }
+ }
+}
