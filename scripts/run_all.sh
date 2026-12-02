@@ -1,6 +1,5 @@
 #!/usr/bin/env bash
-# Full reproduction from scratch (three seeds). Roughly 3 CPU core-hours for steps 1-5
-# and about 24 core-hours for Full-L (steps 6-7). Steps run in order; each skips cached work.
+# Run the main experiments from scratch with three seeds.
 set -euo pipefail
 # Step 0 (once): train the recogniser with the code of arXiv:2605.29919 and import it, e.g.
 #   python scripts/00_import_recogniser.py --source <path>/outputs/models/full --seeds 0,1,2

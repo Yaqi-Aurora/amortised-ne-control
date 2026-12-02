@@ -1,7 +1,7 @@
 """Step 3: Full controller (behavioural cloning + 1,500 PPO updates on 3x3, 4x4, 5x5).
 
   python scripts/03_train_controller.py --seeds 0
-Needs step 2. Writes runs/models/controller/full_seed{s}.pt (about 15-20 minutes per seed, one thread).
+Needs step 2. Writes runs/models/controller/full_seed{s}.pt.
 """
 from _common import parser, seeds
 from amortised_ne.pipeline import Workspace, train_controller

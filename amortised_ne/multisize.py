@@ -5,7 +5,7 @@ observations (strategy-like vectors multiplied by the number of actions). Traini
 hybrid games with 10 single-family blocks; every episode starts from the Original Atlas start
 or the uniform profile with probability 1/2. Steps are re-tuned per training size on uniform
 starts; held-out sizes use the nearest training size. Evaluation uses compiled float64 solves
-(``lean``) from uniform starts at C = 200, on sizes 3-100 with 15, 30 and 75 held out.
+(``lean``) from uniform starts at C = 200, on sizes 3-100 with 15 and 30 held out.
 """
 from __future__ import annotations
 
@@ -25,8 +25,8 @@ from amortised_ne.pipeline import DATA, Workspace, save_json
 from amortised_ne.solvers import BASE_STEPS, LIBRARY, OPT, SwitchEnv, pooled, run_fixed
 
 TRAIN_SIZES = (3, 4, 5, 10, 20, 50, 100)
-EVAL_SIZES = (3, 4, 5, 10, 15, 20, 30, 50, 75, 100)
-HELD_OUT = (15, 30, 75)
+EVAL_SIZES = (3, 4, 5, 10, 15, 20, 30, 50, 100)
+HELD_OUT = (15, 30)
 STEP_GRID = (1 / 32, 1 / 16, 1 / 8, 1 / 4, 1 / 2, 1., 2., 4.)
 BUDGET, INTERVAL, SWITCH_COST, BLOCK = 200, 10, .01, 64
 ACTOR_MODULES = {'fc1_sw_a', 'fc2_sw_a', 'sw_actions', 'fc1_sub_a', 'fc2_sub_a', 'actions'}

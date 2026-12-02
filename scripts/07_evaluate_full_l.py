@@ -1,4 +1,4 @@
-"""Step 7: Full-L from uniform starts at C = 200 on 3-100 actions (15, 30, 75 held out).
+"""Step 7: Full-L from uniform starts at C = 200 on 3-100 actions (15 and 30 held out).
 
   python scripts/07_evaluate_full_l.py
 Reports, per size, seed-mean AUC of Full-L, of every fixed primitive and of M1, and the

@@ -2,7 +2,7 @@
 
   python scripts/06_train_full_l.py --seeds 0
 Needs step 1. Builds the multi-size pools, re-tunes steps, computes references and oracle labels,
-then trains (about 8 core-hours per seed in total; two threads).
+then trains.
 """
 from _common import parser, seeds
 from amortised_ne import multisize as M

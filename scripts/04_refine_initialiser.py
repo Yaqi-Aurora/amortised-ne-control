@@ -1,7 +1,7 @@
 """Step 4: controller-aware refinement (replay of 9 starts, value model, value-guided fine-tuning).
 
   python scripts/04_refine_initialiser.py --seeds 0,1,2
-Needs step 3. Writes runs/models/value/ and runs/models/initialiser/refined_seed{s}.pt (a few minutes per seed).
+Needs step 3. Writes runs/models/value/ and runs/models/initialiser/refined_seed{s}.pt.
 """
 from _common import parser, seeds
 from amortised_ne.controller import load_controller

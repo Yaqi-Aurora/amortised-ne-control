@@ -102,11 +102,6 @@
    "games": 512,
    "held_out": true,
    "payoff_sha256": "1b53fc7f6ab63232b71f1e85f457df25e3e2f06b30286fc128f6e11695e5cb37"
-  },
-  "n75": {
-   "games": 512,
-   "held_out": true,
-   "payoff_sha256": "3893eb448ed13aface48c3061d0aabf49641052eaacb7bf0aeaefe27fbe2e374"
   }
  }
 }

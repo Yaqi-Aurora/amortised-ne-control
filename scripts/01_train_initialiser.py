@@ -1,7 +1,7 @@
 """Step 1: Original Atlas initialiser (Stage A router, then Stage B action head).
 
   python scripts/01_train_initialiser.py --seeds 0,1,2
-Writes runs/models/initialiser/{stageA,original}_seed{s}.pt (about 2 minutes per seed).
+Writes runs/models/initialiser/{stageA,original}_seed{s}.pt.
 """
 import numpy as np
 import torch
