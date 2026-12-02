@@ -14,8 +14,7 @@ pip install -r requirements.txt
 
 ## Run the main experiments
 
-No pretrained weights are distributed. Train the recogniser using the companion
-implementation, then import it before running the main experiments:
+Train the recogniser using the companion implementation, then import it before running the main experiments:
 
 ```bash
 python scripts/00_import_recogniser.py --source <path>/outputs/models/full --seeds 0,1,2
